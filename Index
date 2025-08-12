@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>متجر شنقيط</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>متجر شنقيط</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+  <main>
+    <h2>مرحبا بكم في متجر شنقيط</h2>
+    <p>نقدم لكم أجود المنتجات الموريتانية الأصيلة.</p>
+    <img src="images/welcome.jpg" alt="متجر شنقيط">
+  </main>
+  <footer>
+    <p>© 2025 متجر شنقيط</p>
+  </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>المنتجات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>منتجاتنا</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+  <main>
+    <section class="product">
+      <img src="images/product1.jpg" alt="منتج 1">
+      <h3>تمور شنقيط</h3>
+      <p>تمور طبيعية من واحات آدرار.</p>
+    </section>
+    <section class="product">
+      <img src="images/product2.jpg" alt="منتج 2">
+      <h3>لبن الإبل</h3>
+      <p>طازج ومغذي من مراعي تيرس زمور.</p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 متجر شنقيط</p>
+  </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>من نحن</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>من نحن</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+  <main>
+    <p>متجر شنقيط هو منصة إلكترونية تهدف إلى تسويق المنتجات المحلية الموريتانية بجودة عالية وبأسعار مناسبة.</p>
+    <p>نحن نؤمن بأصالة التراث ونحرص على دعم المنتجين المحليين.</p>
+  </main>
+  <footer>
+    <p>© 2025 متجر شنقيط</p>
+  </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تواصل معنا</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>تواصل معنا</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+  <main>
+    <form>
+      <label for="name">الاسم:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">البريد الإلكتروني:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">رسالتك:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">إرسال</button>
+    </form>
+  </main>
+  <footer>
+    <p>© 2025 متجر شنقيط</p>
+  </footer>
+</body>
+</html>body {
+  font-family: 'Cairo', sans-serif;
+  background-color: #f9f9f9;
+  direction: rtl;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #00695c;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+.product {
+  margin: 20px;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+footer {
+  background-color: #eee;
+  text-align: center;
+  padding: 10px;
+}
